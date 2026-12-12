@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Daily_Limit__c</fullName>
+    <description>Maximum agent-created inquiries and bookings in 24 hours. Default 20.</description>
+    <fieldManageability>DeveloperControlled</fieldManageability>
+    <label>Daily Limit</label>
+    <precision>4</precision>
+    <required>false</required>
+    <scale>0</scale>
+    <type>Number</type>
+</CustomField>

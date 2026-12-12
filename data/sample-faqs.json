@@ -1,0 +1,10 @@
+{
+  "records": [
+    { "attributes": { "type": "Concierge_FAQ__c", "referenceId": "faq1" }, "Category__c": "About", "Sort_Order__c": 10, "Question__c": "What does Acme Studio do?", "Answer__c": "Acme Studio designs and builds websites and Salesforce experiences for small and mid-sized businesses." },
+    { "attributes": { "type": "Concierge_FAQ__c", "referenceId": "faq2" }, "Category__c": "About", "Sort_Order__c": 20, "Question__c": "Where are you based?", "Answer__c": "We are a remote team based in London and work with clients worldwide." },
+    { "attributes": { "type": "Concierge_FAQ__c", "referenceId": "faq3" }, "Category__c": "Services", "Sort_Order__c": 10, "Question__c": "What services do you offer?", "Answer__c": "Website design, Salesforce Experience Cloud sites, Agentforce agents, and ongoing support plans." },
+    { "attributes": { "type": "Concierge_FAQ__c", "referenceId": "faq4" }, "Category__c": "Pricing", "Sort_Order__c": 10, "Question__c": "How much does a project cost?", "Answer__c": "Every project is quoted after a free 30-minute discovery call. Support plans start at 500 GBP a month." },
+    { "attributes": { "type": "Concierge_FAQ__c", "referenceId": "faq5" }, "Category__c": "Process", "Sort_Order__c": 10, "Question__c": "How long does a typical project take?", "Answer__c": "Most websites take 4 to 8 weeks from discovery call to launch." },
+    { "attributes": { "type": "Concierge_FAQ__c", "referenceId": "faq6" }, "Category__c": "Hours", "Sort_Order__c": 10, "Question__c": "When can I reach the team?", "Answer__c": "Monday to Friday, 10:00 to 17:00 UK time. Book a call in this chat or leave a message any time." }
+  ]
+}

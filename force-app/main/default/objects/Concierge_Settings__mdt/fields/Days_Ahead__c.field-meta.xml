@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Days_Ahead__c</fullName>
+    <description>How many days ahead times are offered. Default 7, maximum 30.</description>
+    <fieldManageability>DeveloperControlled</fieldManageability>
+    <label>Days Ahead</label>
+    <precision>4</precision>
+    <required>false</required>
+    <scale>0</scale>
+    <type>Number</type>
+</CustomField>

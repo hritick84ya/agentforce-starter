@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Notice_Hours__c</fullName>
+    <description>Minimum hours between now and a bookable time. Default 12.</description>
+    <fieldManageability>DeveloperControlled</fieldManageability>
+    <label>Notice Hours</label>
+    <precision>4</precision>
+    <required>false</required>
+    <scale>0</scale>
+    <type>Number</type>
+</CustomField>

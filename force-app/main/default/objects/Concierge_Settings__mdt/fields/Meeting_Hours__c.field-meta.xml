@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Meeting_Hours__c</fullName>
+    <description>Bookable hours in the time zone, e.g. 10:00-17:00. Ignored when Availability Event Title is set.</description>
+    <fieldManageability>DeveloperControlled</fieldManageability>
+    <label>Meeting Hours</label>
+    <length>20</length>
+    <required>false</required>
+    <type>Text</type>
+</CustomField>

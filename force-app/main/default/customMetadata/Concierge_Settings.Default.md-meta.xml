@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomMetadata xmlns="http://soap.sforce.com/2006/04/metadata" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+    <label>Default</label>
+    <protected>false</protected>
+    <values><field>Business_Name__c</field><value xsi:type="xsd:string">Acme Studio</value></values>
+    <values><field>Calendar_Provider__c</field><value xsi:type="xsd:string">Mock</value></values>
+    <values><field>Time_Zone__c</field><value xsi:type="xsd:string">Europe/London</value></values>
+    <values><field>Meeting_Days__c</field><value xsi:type="xsd:string">Mon,Tue,Wed,Thu,Fri</value></values>
+    <values><field>Meeting_Hours__c</field><value xsi:type="xsd:string">10:00-17:00</value></values>
+    <values><field>Meeting_Minutes__c</field><value xsi:type="xsd:double">30</value></values>
+    <values><field>Notice_Hours__c</field><value xsi:type="xsd:double">12</value></values>
+    <values><field>Days_Ahead__c</field><value xsi:type="xsd:double">7</value></values>
+    <values><field>Daily_Limit__c</field><value xsi:type="xsd:double">20</value></values>
+    <values><field>Availability_Event_Title__c</field><value xsi:nil="true"/></values>
+    <values><field>Notify_Email__c</field><value xsi:nil="true"/></values>
+</CustomMetadata>

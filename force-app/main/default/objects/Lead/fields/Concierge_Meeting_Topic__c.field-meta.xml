@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Concierge_Meeting_Topic__c</fullName>
+    <description>What the visitor wants to discuss in the booked meeting.</description>
+    <label>Concierge Meeting Topic</label>
+    <length>255</length>
+    <required>false</required>
+    <type>Text</type>
+</CustomField>

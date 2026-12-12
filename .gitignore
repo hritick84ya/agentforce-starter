@@ -1,0 +1,9 @@
+.sf/
+.sfdx/
+.localdevserver/
+node_modules/
+.DS_Store
+*.log
+# Never commit OAuth client files or Auth Provider metadata (it holds the client secret)
+client_secret*.json
+**/authproviders/
