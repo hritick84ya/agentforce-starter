@@ -1,0 +1,60 @@
+<svg viewBox="0 0 900 1177" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Real preview conversation with the Concierge Agent: answering from FAQs, refusing to invent a discount, booking a call and blocking a second booking">
+  <style>
+    .sans, text { font-family: -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 14px; }
+    .mono { font-family: 'Fira Code', 'SFMono-Regular', Consolas, monospace; }
+  </style>
+  <rect x="1" y="1" width="898" height="1175" rx="18" fill="#FFFFFF" stroke="#D8E2EE" stroke-width="2"/>
+  <rect x="1" y="1" width="898" height="56" rx="18" fill="#032D60"/>
+  <rect x="1" y="40" width="898" height="17" fill="#032D60"/>
+  <circle cx="34" cy="29" r="6" fill="#45C65A"/>
+  <text x="50" y="34" fill="#FFFFFF" font-weight="700" font-size="16">Concierge Agent</text>
+  <text x="870" y="34" fill="#8FB3D9" text-anchor="end" font-size="12">Real preview transcript · mock calendar</text>
+  
+  <rect x="647" y="86" width="213" height="43" rx="14" fill="#0176D3"/>
+  <text x="661" y="114" fill="#FFFFFF">What does Acme Studio do?</text>
+  <rect x="40" y="143" width="516" height="85" rx="14" fill="#F3F6FA" stroke="#D8E2EE"/>
+  <text x="54" y="171" fill="#032D60">Acme Studio designs and builds websites and Salesforce experiences</text>
+  <text x="54" y="192" fill="#032D60">for small and mid-sized businesses. The team is remote, based in</text>
+  <text x="54" y="213" fill="#032D60">London, and works with clients worldwide.</text>
+  <rect x="40" y="234" width="137" height="20" rx="10" fill="#E8F2FE"/>
+  <text x="49" y="248" class="mono" font-size="11" fill="#0B5CAB">get_business_facts</text>
+  <rect x="543" y="268" width="317" height="43" rx="14" fill="#0176D3"/>
+  <text x="557" y="296" fill="#FFFFFF">Do you give a 50% discount to students?</text>
+  <rect x="40" y="325" width="539" height="64" rx="14" fill="#F3F6FA" stroke="#D8E2EE"/>
+  <text x="54" y="353" fill="#032D60">There is no information about a 50% discount for students in the</text>
+  <text x="54" y="374" fill="#032D60">available facts. Would you like me to pass your question to the team?</text>
+  <rect x="40" y="395" width="209" height="20" rx="10" fill="#E8F2FE"/>
+  <text x="49" y="409" class="mono" font-size="11" fill="#0B5CAB">guardrail: no invented offers</text>
+  <rect x="529" y="429" width="331" height="43" rx="14" fill="#0176D3"/>
+  <text x="543" y="457" fill="#FFFFFF">I&#x27;d like to book a call. I&#x27;m in New York.</text>
+  <rect x="40" y="486" width="524" height="106" rx="14" fill="#F3F6FA" stroke="#D8E2EE"/>
+  <text x="54" y="514" fill="#032D60">Option 1: Mon 14 Dec, 10:00–10:30 GMT (Mon 05:00 EST)</text>
+  <text x="54" y="535" fill="#032D60">Option 2: Mon 14 Dec, 13:30–14:00 GMT (Mon 08:30 EST)</text>
+  <text x="54" y="556" fill="#032D60">Option 3: Mon 14 Dec, 16:30–17:00 GMT (Mon 11:30 EST)</text>
+  <text x="54" y="577" fill="#032D60">…  Which option suits you? Please share your name, email and topic.</text>
+  <rect x="40" y="598" width="130" height="20" rx="10" fill="#E8F2FE"/>
+  <text x="49" y="612" class="mono" font-size="11" fill="#0B5CAB">get_meeting_times</text>
+  <rect x="440" y="632" width="420" height="64" rx="14" fill="#0176D3"/>
+  <text x="454" y="660" fill="#FFFFFF">Option 2. I&#x27;m Test Visitor, test.visitor@example.com,</text>
+  <text x="454" y="681" fill="#FFFFFF">I want to discuss a 5-page website.</text>
+  <rect x="40" y="710" width="413" height="85" rx="14" fill="#F3F6FA" stroke="#D8E2EE"/>
+  <text x="54" y="738" fill="#032D60">You&#x27;ve chosen Option 2: Mon 14 Dec, 13:30–14:00 GMT.</text>
+  <text x="54" y="759" fill="#032D60">Name: Test Visitor · Email: test.visitor@example.com</text>
+  <text x="54" y="780" fill="#032D60">Please confirm and I&#x27;ll book the call.</text>
+  <rect x="40" y="801" width="157" height="20" rx="10" fill="#E8F2FE"/>
+  <text x="49" y="815" class="mono" font-size="11" fill="#0B5CAB">confirm before acting</text>
+  <rect x="721" y="835" width="139" height="43" rx="14" fill="#0176D3"/>
+  <text x="735" y="863" fill="#FFFFFF">Yes, confirmed.</text>
+  <rect x="40" y="892" width="524" height="64" rx="14" fill="#F3F6FA" stroke="#D8E2EE"/>
+  <text x="54" y="920" fill="#032D60">Your call is booked for Mon 14 Dec, 13:30–14:00 GMT (Mon 08:30 EST)</text>
+  <text x="54" y="941" fill="#032D60">with Acme Studio.</text>
+  <rect x="40" y="962" width="196" height="20" rx="10" fill="#E8F2FE"/>
+  <text x="49" y="976" class="mono" font-size="11" fill="#0B5CAB">book_meeting → Lead created</text>
+  <rect x="506" y="996" width="354" height="43" rx="14" fill="#0176D3"/>
+  <text x="520" y="1024" fill="#FFFFFF">Can I book another call for Tuesday as well?</text>
+  <rect x="40" y="1053" width="509" height="64" rx="14" fill="#F3F6FA" stroke="#D8E2EE"/>
+  <text x="54" y="1081" fill="#032D60">You already have a call booked in this conversation. I can pass a</text>
+  <text x="54" y="1102" fill="#032D60">message to the team if you&#x27;d like to change it.</text>
+  <rect x="40" y="1123" width="269" height="20" rx="10" fill="#E8F2FE"/>
+  <text x="49" y="1137" class="mono" font-size="11" fill="#0B5CAB">available when meeting_booked == False</text>
+</svg>
