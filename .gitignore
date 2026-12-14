@@ -7,3 +7,4 @@ node_modules/
 # Never commit OAuth client files or Auth Provider metadata (it holds the client secret)
 client_secret*.json
 **/authproviders/
+.allai/
